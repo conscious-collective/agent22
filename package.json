@@ -4,8 +4,8 @@
   "version": "0.2.0",
   "type": "module",
   "scripts": {
-    "dev": "tauri dev",
-    "build": "tauri build",
+    "dev": "node initiate && tauri dev",
+    "build": "node initiate && tauri build",
     "tauri": "tauri",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
